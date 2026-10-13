@@ -46,7 +46,11 @@ const MODEL_MAPPING = {
   'deepfast': 'deepseek-ai/deepseek-v4-flash-0731',
   'deep4': 'deepseek-ai/deepseek-v4-pro-0813',
   'glmfast': 'z-ai/glm-5-3-flash',
-  'deep41f': 'deepseek-ai/deepseek-v4.1-flash'
+  'deep41f': 'deepseek-ai/deepseek-v4.1-flash',
+  'laguna': 'poolside/laguna-xs-2.1',
+  'nano': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
+  'light': 'nvidia/nemotron-3.5-lightning-30b-a3b'
+
 };
 
 // 🆕 Estado simples de saúde por modelo, só pra observabilidade via /health
