@@ -41,10 +41,10 @@ const NIM_REQUEST_TIMEOUT = parseInt(process.env.NIM_REQUEST_TIMEOUT_MS || '3000
 
 // Model mapping (adjust based on available NIM models)
 const MODEL_MAPPING = {
-  'glm': 'z-ai/glm-5.3',
-  'kimi': 'moonshotai/kimi-k3',
+  'glm': 'z-ai/glm-5-3-flash',
+  'kimi': 'moonshotai/kimi-k3.1-pro',
   'deepfast': 'deepseek-ai/deepseek-v4-flash-0731',
-  'deep4': 'deepseek-ai/deepseek-v4-pro-0813',
+  'bolt': 'nvidia/nemotron-3.5-bolt-e4b',
   'glmfast': 'z-ai/glm-5-3-flash',
   'deep41f': 'deepseek-ai/deepseek-v4.1-flash',
   'laguna': 'poolside/laguna-xs-2.1',
